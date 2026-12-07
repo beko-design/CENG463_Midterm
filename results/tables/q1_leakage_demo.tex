@@ -1,0 +1,13 @@
+\begin{tabular}{llrrr}
+\toprule
+experiment & procedure & cv roc auc mean & cv roc auc std & cv macro f1 mean \\
+\midrule
+D1 noise-only features (2000 noise, k=20, n=2000) & VALID: SelectKBest inside each CV fold & 0.4882 & 0.0062 & 0.4572 \\
+D1 noise-only features (2000 noise, k=20, n=2000) & INVALID: SelectKBest fitted on all rows before CV & 0.6606 & 0.0237 & 0.5132 \\
+D2 target-mean encoding of high-cardinality key & VALID: no encoded key (reference pipeline) & 0.9043 & 0.0055 & 0.7806 \\
+D2 target-mean encoding of high-cardinality key & VALID: encoding fitted on training fold only & 0.8986 & 0.0056 & 0.7672 \\
+D2 target-mean encoding of high-cardinality key & INVALID: encoding fitted on all rows (uses own label) & 0.9449 & 0.0041 & 0.8358 \\
+D2 target-mean encoding of high-cardinality key & INVALID procedure, scored on untouched validation split & 0.8788 & -- & 0.7483 \\
+D2 target-mean encoding of high-cardinality key & VALID procedure, scored on untouched validation split & 0.9015 & -- & 0.7727 \\
+\bottomrule
+\end{tabular}

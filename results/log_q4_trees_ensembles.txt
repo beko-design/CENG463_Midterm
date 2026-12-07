@@ -1,0 +1,31 @@
+                   model  accuracy  macro_f1  train_macro_f1  train_time_s  inference_ms_per_1000
+0  LogReg (Q2 reference)  0.853044  0.784033        0.781095      0.379539               2.089141
+1           DecisionTree  0.860627  0.796353        0.802654      0.126291               1.637100
+2           RandomForest  0.864726  0.802210        0.881668      1.392151               9.389842
+3               AdaBoost  0.866264  0.802279        0.797646     35.993768             142.835229
+4       GradientBoosting  0.875384  0.818526        0.829084      8.829293               5.011151
+  criterion       max      mean
+0   entropy  0.795246  0.774562
+1      gini  0.796353  0.771227
+  max_features  bootstrap  mean_pairwise_tree_corr  mean_single_tree_val_f1  forest_val_f1  mean_tree_pred_variance
+0            1       True                 0.548804                 0.735668       0.782119                 0.078515
+1            1      False                 0.646909                 0.742713       0.772667                 0.060283
+2         sqrt       True                 0.578012                 0.744818       0.788012                 0.074196
+3          0.5       True                 0.585994                 0.746260       0.783210                 0.073054
+4          1.0       True                 0.591458                 0.743805       0.781192                 0.072737
+5          1.0      False                 0.939323                 0.747575       0.743129                 0.010589
+{'DecisionTree': {'criterion': 'gini', 'max_depth': 12, 'min_samples_leaf': 1, 'ccp_alpha': 0.0001}, 'RandomForest': {'n_estimators': 100, 'max_depth': 16, 'max_features': 0.5}, 'AdaBoost': {'learning_rate': 1.0, 'n_estimators': 4000}, 'GradientBoosting': {'learning_rate': 0.1, 'n_estimators': 600}}
+model           AdaBoost  DecisionTree  GradientBoosting  LogReg (Q2 reference)  RandomForest
+feature                                                                                      
+age               0.0409        0.0364            0.0341                 0.0114        0.0331
+capital_gain      0.0639        0.0639            0.0740                 0.0474        0.0663
+capital_loss      0.0198        0.0171            0.0261                 0.0098        0.0199
+education_num     0.0432        0.0683            0.0405                 0.0516        0.0552
+hours_per_week    0.0156        0.0160            0.0157                 0.0120        0.0132
+marital_status    0.0083        0.0012            0.0098                 0.0929        0.0130
+native_country    0.0002        0.0001            0.0005                 0.0006        0.0003
+occupation        0.0213        0.0155            0.0288                 0.0321        0.0167
+race              0.0016        0.0000            0.0014                 0.0013        0.0013
+relationship      0.0740        0.0960            0.0634                 0.0164        0.0784
+sex               0.0107        0.0005            0.0054                 0.0143        0.0005
+workclass         0.0011        0.0016            0.0039                 0.0019        0.0039

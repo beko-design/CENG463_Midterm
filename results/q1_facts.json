@@ -1,0 +1,20 @@
+{
+  "rows_raw": 48842,
+  "exact_duplicates": 52,
+  "rows_after_dedup": 48790,
+  "rows_any_missing": 3620,
+  "capital_gain_99999": 244,
+  "capital_gain_zero_pct": 91.73866754023177,
+  "capital_loss_zero_pct": 95.3277916547234,
+  "age_eq_90": 55,
+  "hours_eq_99": 137,
+  "native_country_levels_lt20": 2,
+  "education_to_education_num_is_1to1": true,
+  "class_counts": {
+    "<=50K": 37155,
+    ">50K": 11687
+  },
+  "positive_rate_after_dedup": 0.23941381430621028,
+  "n_unique_te_key_dev": 9024,
+  "te_key_singleton_share_dev": 0.13478684156589466
+}

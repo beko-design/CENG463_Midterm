@@ -1,0 +1,7 @@
+model,win_share
+LogReg,0.9526
+DecisionTree,0.0316
+GradientBoosting,0.0086
+AdaBoost,0.0054
+RandomForest,0.0014
+NaiveBayes,0.0004

@@ -1,0 +1,21 @@
+{
+  "DecisionTree": {
+    "criterion": "gini",
+    "max_depth": 12,
+    "min_samples_leaf": 1,
+    "ccp_alpha": 0.0001
+  },
+  "RandomForest": {
+    "n_estimators": 100,
+    "max_depth": 16,
+    "max_features": 0.5
+  },
+  "AdaBoost": {
+    "learning_rate": 1.0,
+    "n_estimators": 4000
+  },
+  "GradientBoosting": {
+    "learning_rate": 0.1,
+    "n_estimators": 600
+  }
+}

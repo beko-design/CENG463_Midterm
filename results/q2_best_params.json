@@ -1,0 +1,18 @@
+{
+  "Dummy": {
+    "strategy": "most_frequent"
+  },
+  "LogReg": {
+    "C": 1,
+    "class_weight": null
+  },
+  "NB": {
+    "repr": "categorical (quantile bins + codes)",
+    "smoothing": 1,
+    "n_bins": 20
+  },
+  "kNN": {
+    "k": 31,
+    "weights": "uniform"
+  }
+}

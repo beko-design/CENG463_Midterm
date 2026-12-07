@@ -1,0 +1,21 @@
+\begin{tabular}{llrrrlllll}
+\toprule
+feature & type & n unique & missing & missing pct & min & median & max & top level pct & note \\
+\midrule
+age & numeric & 74 & 0 & 0.00 & 17 & 37.00 & 90 &  & top-coded at 90 \\
+workclass & categorical & 8 & 2799 & 5.73 &  &  &  & 73.60 & missing ('?') \\
+fnlwgt & numeric & 28523 & 0 & 0.00 & 12285 & 178144.50 & 1490400 &  & census sampling weight, not a person attribute -> dropped \\
+education & categorical & 16 & 0 & 0.00 &  &  &  & 32.30 & 1:1 duplicate of education\_num -> dropped \\
+education\_num & numeric & 16 & 0 & 0.00 & 1 & 10.00 & 16 &  &  \\
+marital\_status & categorical & 7 & 0 & 0.00 &  &  &  & 45.80 &  \\
+occupation & categorical & 14 & 2809 & 5.75 &  &  &  & 13.40 & missing ('?') \\
+relationship & categorical & 6 & 0 & 0.00 &  &  &  & 40.40 &  \\
+race & categorical & 5 & 0 & 0.00 &  &  &  & 85.50 &  \\
+sex & categorical & 2 & 0 & 0.00 &  &  &  & 66.80 &  \\
+capital\_gain & numeric & 123 & 0 & 0.00 & 0 & 0.00 & 99999 &  & zero-inflated; 99999 is a top-code \\
+capital\_loss & numeric & 99 & 0 & 0.00 & 0 & 0.00 & 4356 &  & zero-inflated \\
+hours\_per\_week & numeric & 96 & 0 & 0.00 & 1 & 40.00 & 99 &  & values 1 and 99 are extremes \\
+native\_country & categorical & 41 & 857 & 1.75 &  &  &  & 91.30 & high cardinality, rare levels \\
+income & categorical & 2 & 0 & 0.00 &  &  &  & 76.10 & target \\
+\bottomrule
+\end{tabular}

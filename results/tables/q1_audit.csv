@@ -1,0 +1,16 @@
+feature,type,n_unique,missing,missing_pct,min,median,max,top_level_pct,note
+age,numeric,74,0,0.0,17,37.0,90,,top-coded at 90
+workclass,categorical,8,2799,5.7307235575938735,,,,73.6,missing ('?')
+fnlwgt,numeric,28523,0,0.0,12285,178144.5,1490400,,"census sampling weight, not a person attribute -> dropped"
+education,categorical,16,0,0.0,,,,32.3,1:1 duplicate of education_num -> dropped
+education_num,numeric,16,0,0.0,1,10.0,16,,
+marital_status,categorical,7,0,0.0,,,,45.8,
+occupation,categorical,14,2809,5.751197739650301,,,,13.4,missing ('?')
+relationship,categorical,6,0,0.0,,,,40.4,
+race,categorical,5,0,0.0,,,,85.5,
+sex,categorical,2,0,0.0,,,,66.8,
+capital_gain,numeric,123,0,0.0,0,0.0,99999,,zero-inflated; 99999 is a top-code
+capital_loss,numeric,99,0,0.0,0,0.0,4356,,zero-inflated
+hours_per_week,numeric,96,0,0.0,1,40.0,99,,values 1 and 99 are extremes
+native_country,categorical,41,857,1.7546374022357807,,,,91.3,"high cardinality, rare levels"
+income,categorical,2,0,0.0,,,,76.1,target

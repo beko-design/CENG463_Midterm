@@ -1,0 +1,9 @@
+\begin{tabular}{rllr}
+\toprule
+val row & true & path & leaf share of val \\
+\midrule
+44822 & <=50K & marital\_status\_Married-civ-spouse <= 0.50 -> capital\_gain <= 7055.50 -> education\_num <= 13.50 -> leaf 3: P(>50K)=0.04, n\_train=14684 & 0.508 \\
+17694 & >50K & marital\_status\_Married-civ-spouse > 0.50 -> education\_num <= 12.50 -> capital\_gain <= 5095.50 -> leaf 10: P(>50K)=0.30, n\_train=9060 & 0.301 \\
+17816 & >50K & marital\_status\_Married-civ-spouse > 0.50 -> education\_num > 12.50 -> capital\_gain <= 5095.50 -> leaf 13: P(>50K)=0.67, n\_train=3382 & 0.112 \\
+\bottomrule
+\end{tabular}

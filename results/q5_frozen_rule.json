@@ -1,0 +1,54 @@
+{
+  "selection_rule": "highest weighted multi-criteria score with base weights",
+  "base_weights": {
+    "cv_macro_f1": 0.45,
+    "robustness_mean_f1": 0.15,
+    "interpretability_1to5": 0.2,
+    "train_plus_inference_s": 0.1,
+    "simplicity_1to5": 0.1
+  },
+  "selected_model": "GradientBoosting",
+  "hyperparameters": {
+    "q2": {
+      "Dummy": {
+        "strategy": "most_frequent"
+      },
+      "LogReg": {
+        "C": 1,
+        "class_weight": null
+      },
+      "NB": {
+        "repr": "categorical (quantile bins + codes)",
+        "smoothing": 1,
+        "n_bins": 20
+      },
+      "kNN": {
+        "k": 31,
+        "weights": "uniform"
+      }
+    },
+    "q4": {
+      "DecisionTree": {
+        "criterion": "gini",
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "ccp_alpha": 0.0001
+      },
+      "RandomForest": {
+        "n_estimators": 100,
+        "max_depth": 16,
+        "max_features": 0.5
+      },
+      "AdaBoost": {
+        "learning_rate": 1.0,
+        "n_estimators": 4000
+      },
+      "GradientBoosting": {
+        "learning_rate": 0.1,
+        "n_estimators": 600
+      }
+    }
+  },
+  "final_training_data": "train+validation (fixed split)",
+  "threshold": 0.5
+}

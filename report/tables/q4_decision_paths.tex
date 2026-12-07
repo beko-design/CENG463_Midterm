@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\scriptsize
+\caption{Decision paths of three validation examples through the depth-3 tree (most populated leaves).}
+\label{tab:q4_decision_paths}
+\begin{tabular}{p{1.1cm}p{1.0cm}p{11.2cm}p{1.2cm}}
+\toprule
+val row & true & decision path (depth-3 tree) & leaf share \\
+\midrule
+44822 & $\le$50K & \scriptsize marital\_status\_Married-civ-spouse $\le$ 0.50 $\to$ capital\_gain $\le$ 7055.50 $\to$ education\_num $\le$ 13.50 $\to$ leaf 3: P($>$50K)=0.04, n\_train=14684 & 0.508 \\
+17694 & $>$50K & \scriptsize marital\_status\_Married-civ-spouse $>$ 0.50 $\to$ education\_num $\le$ 12.50 $\to$ capital\_gain $\le$ 5095.50 $\to$ leaf 10: P($>$50K)=0.30, n\_train=9060 & 0.301 \\
+17816 & $>$50K & \scriptsize marital\_status\_Married-civ-spouse $>$ 0.50 $\to$ education\_num $>$ 12.50 $\to$ capital\_gain $\le$ 5095.50 $\to$ leaf 13: P($>$50K)=0.67, n\_train=3382 & 0.112 \\
+\bottomrule
+\end{tabular}
+\end{table}

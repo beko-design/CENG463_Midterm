@@ -1,0 +1,44 @@
+{
+  "n_rows": 20640,
+  "n_duplicates": 0,
+  "missing": {
+    "total_bedrooms": 207
+  },
+  "target_capped_500001": 965,
+  "median_income_capped_15.0001": 49,
+  "housing_median_age_capped_52": 1273,
+  "ocean_proximity_counts": {
+    "<1H OCEAN": 9136,
+    "INLAND": 6551,
+    "NEAR OCEAN": 2658,
+    "NEAR BAY": 2290,
+    "ISLAND": 5
+  },
+  "target_skew": 0.9777632739098342,
+  "split_sizes": {
+    "train": 12384,
+    "validation": 4128,
+    "test": 4128
+  },
+  "ridge_alpha_min": 0.1,
+  "ridge_alpha_1se": 316.2277660168379,
+  "lasso_alpha_min": 0.31622776601683794,
+  "lasso_alpha_1se": 1000.0,
+  "best_tree_depth": 10,
+  "rf_best": {
+    "min_samples_leaf": 1,
+    "max_features": 0.5
+  },
+  "lasso_zero_coefs": [],
+  "lasso_1se_zero_coefs": [
+    "total_rooms",
+    "ocean_proximity_ISLAND",
+    "ocean_proximity_NEAR BAY"
+  ],
+  "best_validation_model": "Random forest",
+  "residuals_at_cap": {
+    "n_val_at_cap": 207,
+    "mean_residual_at_cap": 68754.21371980675,
+    "mean_residual_below_cap": -3864.121991838818
+  }
+}

@@ -1,0 +1,4 @@
+val_row,true,path,leaf_share_of_val
+44822,<=50K,"marital_status_Married-civ-spouse <= 0.50 -> capital_gain <= 7055.50 -> education_num <= 13.50 -> leaf 3: P(>50K)=0.04, n_train=14684",0.507788481246157
+17694,>50K,"marital_status_Married-civ-spouse > 0.50 -> education_num <= 12.50 -> capital_gain <= 5095.50 -> leaf 10: P(>50K)=0.30, n_train=9060",0.3006763681082189
+17816,>50K,"marital_status_Married-civ-spouse > 0.50 -> education_num > 12.50 -> capital_gain <= 5095.50 -> leaf 13: P(>50K)=0.67, n_train=3382",0.11221561795449887

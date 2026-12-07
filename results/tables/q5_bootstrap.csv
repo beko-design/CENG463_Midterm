@@ -1,0 +1,3 @@
+model_A,model_B,observed_diff,boot_mean_diff,ci95_low,ci95_high,share_diff_le_0,B,n,unit
+GradientBoosting,RandomForest,0.014376021047766918,0.01438645484125314,0.011494244923236807,0.01746302774143684,0.0,5000,39032,"example (OOF predictions, train+validation)"
+GradientBoosting,LogReg,0.03296972931483577,0.03299493823069805,0.029351290064659166,0.03663394526857879,0.0,5000,39032,"example (OOF predictions, train+validation)"

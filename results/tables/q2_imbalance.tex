@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrrrrr}
+\toprule
+model & intervention & train pos rate & accuracy & macro f1 & recall <=50K & recall >50K & FN(>50K missed) & FP \\
+\midrule
+LogReg & none & 0.2394 & 0.8530 & 0.7840 & 0.9324 & 0.6010 & 932 & 502 \\
+LogReg & class\_weight='balanced' & 0.2394 & 0.8091 & 0.7716 & 0.7982 & 0.8438 & 365 & 1498 \\
+LogReg & random oversampling (train only) & 0.5000 & 0.8077 & 0.7709 & 0.7945 & 0.8497 & 351 & 1525 \\
+LogReg & random undersampling (train only) & 0.5000 & 0.8044 & 0.7674 & 0.7908 & 0.8476 & 356 & 1553 \\
+NB & none & 0.2394 & 0.8163 & 0.7703 & 0.8305 & 0.7710 & 535 & 1258 \\
+NB & random oversampling (train only) & 0.5000 & 0.7798 & 0.7471 & 0.7489 & 0.8780 & 285 & 1864 \\
+NB & random undersampling (train only) & 0.5000 & 0.7787 & 0.7463 & 0.7470 & 0.8797 & 281 & 1878 \\
+kNN & none & 0.2394 & 0.8461 & 0.7755 & 0.9247 & 0.5963 & 943 & 559 \\
+kNN & random oversampling (train only) & 0.5000 & 0.7946 & 0.7568 & 0.7816 & 0.8360 & 383 & 1621 \\
+kNN & random undersampling (train only) & 0.5000 & 0.7924 & 0.7559 & 0.7750 & 0.8476 & 356 & 1670 \\
+\bottomrule
+\end{tabular}

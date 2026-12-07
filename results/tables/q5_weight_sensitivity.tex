@@ -1,0 +1,26 @@
+\begin{tabular}{lrllr}
+\toprule
+perturbed criterion & factor & winner & runner up & margin \\
+\midrule
+cv\_macro\_f1 & 0.0000 & LogReg & NaiveBayes & 0.1891 \\
+cv\_macro\_f1 & 0.5000 & LogReg & DecisionTree & 0.1000 \\
+cv\_macro\_f1 & 2.0000 & GradientBoosting & RandomForest & 0.1592 \\
+cv\_macro\_f1 & 3.0000 & GradientBoosting & RandomForest & 0.2016 \\
+robustness\_mean\_f1 & 0.0000 & DecisionTree & GradientBoosting & 0.0212 \\
+robustness\_mean\_f1 & 0.5000 & GradientBoosting & LogReg & 0.0113 \\
+robustness\_mean\_f1 & 2.0000 & GradientBoosting & AdaBoost & 0.0038 \\
+robustness\_mean\_f1 & 3.0000 & AdaBoost & GradientBoosting & 0.0461 \\
+interpretability\_1to5 & 0.0000 & GradientBoosting & RandomForest & 0.0982 \\
+interpretability\_1to5 & 0.5000 & GradientBoosting & RandomForest & 0.0873 \\
+interpretability\_1to5 & 2.0000 & LogReg & DecisionTree & 0.0798 \\
+interpretability\_1to5 & 3.0000 & LogReg & DecisionTree & 0.1160 \\
+train\_plus\_inference\_s & 0.0000 & GradientBoosting & AdaBoost & 0.0496 \\
+train\_plus\_inference\_s & 0.5000 & GradientBoosting & LogReg & 0.0375 \\
+train\_plus\_inference\_s & 2.0000 & LogReg & DecisionTree & 0.0010 \\
+train\_plus\_inference\_s & 3.0000 & DecisionTree & LogReg & 0.0223 \\
+simplicity\_1to5 & 0.0000 & GradientBoosting & AdaBoost & 0.0763 \\
+simplicity\_1to5 & 0.5000 & GradientBoosting & LogReg & 0.0675 \\
+simplicity\_1to5 & 2.0000 & LogReg & DecisionTree & 0.0567 \\
+simplicity\_1to5 & 3.0000 & LogReg & DecisionTree & 0.0798 \\
+\bottomrule
+\end{tabular}

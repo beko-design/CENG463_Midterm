@@ -1,0 +1,16 @@
+C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
+  warnings.warn(
+              model  selected  accuracy  macro_f1     macro_f1_ci95   roc_auc    pr_auc  recall_<=50K  recall_>50K
+0            LogReg     False  0.853146  0.785890  [0.7761, 0.7960]  0.907774  0.768887      0.929264     0.611301
+1        NaiveBayes     False  0.811232  0.766732  [0.7576, 0.7763]  0.893217  0.729809      0.820399     0.782106
+2               kNN     False  0.852839  0.788086  [0.7783, 0.7969]  0.903164  0.752687      0.924010     0.626712
+3      DecisionTree     False  0.865649  0.804836  [0.7950, 0.8144]  0.910832  0.795267      0.936001     0.642123
+4      RandomForest     False  0.870670  0.811408  [0.8016, 0.8203]  0.921438  0.819729      0.940852     0.647688
+5          AdaBoost     False  0.865341  0.800881  [0.7915, 0.8102]  0.920663  0.809116      0.942873     0.619007
+6  GradientBoosting      True  0.877024  0.822332  [0.8129, 0.8318]  0.931635  0.839113      0.941256     0.672945

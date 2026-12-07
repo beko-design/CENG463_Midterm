@@ -1,0 +1,7 @@
+{
+  "error_analysis_model": "LogReg",
+  "n_errors": 1434,
+  "n_FN": 932,
+  "n_FP": 502,
+  "threshold_oof": 0.4
+}

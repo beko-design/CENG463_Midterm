@@ -1,0 +1,6 @@
+model family,numeric,categorical,scaling
+Logistic Regression,median impute + standardise,mode impute + one-hot (ignore unknown),required (regularisation and optimisation are scale-sensitive)
+k-NN,median impute + standardise,mode impute + one-hot (ignore unknown),required (Euclidean distance)
+Gaussian NB,"median impute (+ standardise, harmless)",one-hot treated as Gaussian (approximation),not required (per-feature variances)
+Categorical NB,median impute + quantile binning,mode impute + ordinal codes,not applicable (counts)
+Trees / ensembles,"median impute, no scaling",mode impute + ordinal codes (unknown -> -1),not required (split thresholds invariant to monotone transforms)

@@ -1,0 +1,27 @@
+    partition      n  pct_of_total  n_pos(>50K)  pos_rate
+0       train  29274          60.0         7009  0.239427
+1  validation   9758          20.0         2336  0.239393
+2        test   9758          20.0         2336  0.239393
+3       total  48790         100.0        11681  0.239414
+               scenario    sampling   partition  mean_abs_dev_pp  p95_abs_dev_pp  max_abs_dev_pp
+0   full data (n=48790)  stratified       train         0.001366        0.001366        0.001366
+1   full data (n=48790)  stratified  validation         0.002050        0.002050        0.002050
+2   full data (n=48790)  stratified        test         0.002050        0.002050        0.002050
+3   full data (n=48790)      random       train         0.129658        0.326570        0.472774
+4   full data (n=48790)      random  validation         0.298893        0.684567        1.047346
+5   full data (n=48790)      random        test         0.313753        0.777003        0.992007
+6       subsample n=500  stratified       train         0.000000        0.000000        0.000000
+7       subsample n=500  stratified  validation         0.000000        0.000000        0.000000
+8       subsample n=500  stratified        test         0.000000        0.000000        0.000000
+9       subsample n=500      random       train         1.063333        2.666667        4.333333
+10      subsample n=500      random  validation         2.820000        6.000000       11.000000
+11      subsample n=500      random        test         2.590000        7.000000       10.000000
+                                          experiment                                                procedure  cv_roc_auc_mean  cv_roc_auc_std  cv_macro_f1_mean
+0  D1 noise-only features (2000 noise, k=20, n=2000)                   VALID: SelectKBest inside each CV fold         0.488248        0.006227          0.457180
+1  D1 noise-only features (2000 noise, k=20, n=2000)        INVALID: SelectKBest fitted on all rows before CV         0.660596        0.023656          0.513188
+2    D2 target-mean encoding of high-cardinality key               VALID: no encoded key (reference pipeline)         0.904307        0.005507          0.780596
+3    D2 target-mean encoding of high-cardinality key             VALID: encoding fitted on training fold only         0.898619        0.005567          0.767215
+4    D2 target-mean encoding of high-cardinality key    INVALID: encoding fitted on all rows (uses own label)         0.944867        0.004078          0.835810
+5    D2 target-mean encoding of high-cardinality key  INVALID procedure, scored on untouched validation split         0.878801             NaN          0.748331
+6    D2 target-mean encoding of high-cardinality key    VALID procedure, scored on untouched validation split         0.901461             NaN          0.772683
+{'rows_raw': 48842, 'exact_duplicates': 52, 'rows_after_dedup': 48790, 'rows_any_missing': 3620, 'capital_gain_99999': 244, 'capital_gain_zero_pct': 91.73866754023177, 'capital_loss_zero_pct': 95.3277916547234, 'age_eq_90': 55, 'hours_eq_99': 137, 'native_country_levels_lt20': 2, 'education_to_education_num_is_1to1': True, 'class_counts': {'<=50K': 37155, '>50K': 11687}, 'positive_rate_after_dedup': 0.23941381430621028, 'n_unique_te_key_dev': 9024, 'te_key_singleton_share_dev': 0.13478684156589466}

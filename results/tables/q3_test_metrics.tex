@@ -1,0 +1,14 @@
+\begin{tabular}{lrrr}
+\toprule
+model & MAE & RMSE & R2 \\
+\midrule
+Dummy (mean) & 90529.569 & 114480.562 & -0.000 \\
+OLS & 50720.187 & 70084.567 & 0.625 \\
+Ridge (alpha=0.1) & 50723.173 & 70085.198 & 0.625 \\
+Lasso (alpha=0.316) & 50720.650 & 70084.504 & 0.625 \\
+Ridge 1-SE (alpha=316) & 50571.301 & 69972.708 & 0.626 \\
+Lasso 1-SE (alpha=1e+03) & 50777.002 & 70340.846 & 0.622 \\
+Decision tree (depth=10) & 41126.000 & 62115.237 & 0.706 \\
+Random forest & 32519.118 & 49689.354 & 0.812 \\
+\bottomrule
+\end{tabular}
