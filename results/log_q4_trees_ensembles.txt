@@ -1,9 +1,9 @@
                    model  accuracy  macro_f1  train_macro_f1  train_time_s  inference_ms_per_1000
-0  LogReg (Q2 reference)  0.853044  0.784033        0.781095      0.379539               2.089141
-1           DecisionTree  0.860627  0.796353        0.802654      0.126291               1.637100
-2           RandomForest  0.864726  0.802210        0.881668      1.392151               9.389842
-3               AdaBoost  0.866264  0.802279        0.797646     35.993768             142.835229
-4       GradientBoosting  0.875384  0.818526        0.829084      8.829293               5.011151
+0  LogReg (Q2 reference)  0.853044  0.784033        0.781095      0.585797               2.054509
+1           DecisionTree  0.860627  0.796353        0.802654      0.111208               1.965997
+2           RandomForest  0.864726  0.802210        0.881668      0.531760               6.899980
+3               AdaBoost  0.866264  0.802279        0.797646     72.078014             202.137702
+4       GradientBoosting  0.875384  0.818526        0.829084     11.923976               5.722136
   criterion       max      mean
 0   entropy  0.795246  0.774562
 1      gini  0.796353  0.771227
@@ -18,7 +18,7 @@
 model           AdaBoost  DecisionTree  GradientBoosting  LogReg (Q2 reference)  RandomForest
 feature                                                                                      
 age               0.0409        0.0364            0.0341                 0.0114        0.0331
-capital_gain      0.0639        0.0639            0.0740                 0.0474        0.0663
+capital_gain      0.0639        0.0639            0.0739                 0.0474        0.0663
 capital_loss      0.0198        0.0171            0.0261                 0.0098        0.0199
 education_num     0.0432        0.0683            0.0405                 0.0516        0.0552
 hours_per_week    0.0156        0.0160            0.0157                 0.0120        0.0132

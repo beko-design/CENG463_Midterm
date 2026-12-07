@@ -81,7 +81,7 @@ for model, grid in GRIDS.items():
 tune = pd.DataFrame(rows)
 for model in GRIDS:
     sub = tune[tune.model == model].dropna(axis=1, how="all")
-    save_table(sub, f"q2_grid_{model}", caption=f"Validation grid for {model} (selection metric: Macro-F1).")
+    save_table(sub, f"q2_grid_{model}", float_fmt="%.4g", caption=f"Validation grid for {model} (selection metric: Macro-F1).")
 save_json({m: v[0] for m, v in best.items()}, "q2_best_params")
 
 # sensitivity plots

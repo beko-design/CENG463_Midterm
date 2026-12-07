@@ -1,17 +1,17 @@
                       model     train_MAE     train_RMSE  train_R2       val_MAE       val_RMSE    val_R2     fit_s
-0              Dummy (mean)  90932.751577  115091.514335  0.000000  92479.306051  117190.261467 -0.000174  0.012320
-1                       OLS  49518.403809   68387.328315  0.646927  50101.785452   68645.277900  0.656826  0.015735
-2         Ridge (alpha=0.1)  49518.884305   68387.447440  0.646926  50097.408956   68634.968992  0.656929  0.012901
-3       Lasso (alpha=0.316)  49518.506955   68387.332919  0.646927  50100.933297   68643.139092  0.656848  0.027001
-4    Ridge 1-SE (alpha=316)  49806.507619   68802.639856  0.642625  50326.479098   68893.072758  0.654344  0.012371
-5  Lasso 1-SE (alpha=1e+03)  49990.239896   69005.315998  0.640517  50462.432009   69031.673986  0.652952  0.019680
-6  Decision tree (depth=10)  31425.324129   46677.950185  0.835511  41203.035334   61953.198382  0.720475  0.063800
-7             Random forest  11970.003949   18094.820916  0.975282  32662.505148   49365.135149  0.822527  2.992500
+0              Dummy (mean)  90932.751577  115091.514335  0.000000  92479.306051  117190.261467 -0.000174  0.040886
+1                       OLS  49518.403809   68387.328315  0.646927  50101.785452   68645.277900  0.656826  0.048070
+2         Ridge (alpha=0.1)  49518.884305   68387.447440  0.646926  50097.408956   68634.968992  0.656929  0.038717
+3       Lasso (alpha=0.316)  49518.506955   68387.332919  0.646927  50100.933297   68643.139092  0.656848  1.260355
+4    Ridge 1-SE (alpha=316)  49806.507619   68802.639856  0.642625  50326.479098   68893.072758  0.654344  0.037933
+5  Lasso 1-SE (alpha=1e+03)  49990.239896   69005.315998  0.640517  50462.432009   69031.673986  0.652952  0.506162
+6  Decision tree (depth=10)  31425.324129   46677.950185  0.835511  41203.035334   61953.198382  0.720475  0.198793
+7             Random forest  11970.003949   18094.820916  0.975282  32662.505148   49365.135149  0.822527  4.290432
    degree  n_features    train_RMSE       val_RMSE
 0       1          12  68387.328315   68645.277900
 1       2          90  61283.299005   63932.955229
-2       3         454  53789.912049   85365.895547
-3       4        1819  48369.990531  192194.875500
+2       3         454  53789.912049   85365.895544
+3       4        1819  48369.990531  192194.875769
                        feature            OLS          Ridge          Lasso     Ridge_1SE     Lasso_1SE   OLS_boot_sd  Ridge_boot_sd  Lasso_boot_sd  Ridge_1SE_boot_sd  Lasso_1SE_boot_sd
 0                    longitude  -55051.885886  -55050.413410  -55046.587170 -35228.227264 -33466.346244   2849.448532    2848.602446    2849.266402        1315.540791        2440.117542
 1                     latitude  -55585.199747  -55585.011434  -55580.884174 -35947.996122 -33911.900385   3067.959448    3066.869136    3067.767012        1390.188063        2609.456701
@@ -34,4 +34,4 @@
 5  Lasso 1-SE (alpha=1e+03)  50777.001901   70340.845762  0.622421
 6  Decision tree (depth=10)  41126.000084   62115.236972  0.705565
 7             Random forest  32519.117989   49689.354205  0.811583
-{'n_rows': 20640, 'n_duplicates': 0, 'missing': {'total_bedrooms': 207}, 'target_capped_500001': 965, 'median_income_capped_15.0001': 49, 'housing_median_age_capped_52': 1273, 'ocean_proximity_counts': {'<1H OCEAN': 9136, 'INLAND': 6551, 'NEAR OCEAN': 2658, 'NEAR BAY': 2290, 'ISLAND': 5}, 'target_skew': 0.9777632739098342, 'split_sizes': {'train': 12384, 'validation': 4128, 'test': 4128}, 'ridge_alpha_min': 0.1, 'ridge_alpha_1se': 316.2277660168379, 'lasso_alpha_min': 0.31622776601683794, 'lasso_alpha_1se': 1000.0, 'best_tree_depth': 10, 'rf_best': {'min_samples_leaf': 1, 'max_features': 0.5}, 'lasso_zero_coefs': [], 'lasso_1se_zero_coefs': ['total_rooms', 'ocean_proximity_ISLAND', 'ocean_proximity_NEAR BAY'], 'best_validation_model': 'Random forest', 'residuals_at_cap': {'n_val_at_cap': 207, 'mean_residual_at_cap': 68754.21371980675, 'mean_residual_below_cap': -3864.121991838818}}
+{'n_rows': 20640, 'n_duplicates': 0, 'missing': {'total_bedrooms': 207}, 'target_capped_500001': 965, 'median_income_capped_15.0001': 49, 'housing_median_age_capped_52': 1273, 'ocean_proximity_counts': {'<1H OCEAN': 9136, 'INLAND': 6551, 'NEAR OCEAN': 2658, 'NEAR BAY': 2290, 'ISLAND': 5}, 'target_skew': 0.9777632739098342, 'split_sizes': {'train': 12384, 'validation': 4128, 'test': 4128}, 'ridge_alpha_min': 0.1, 'ridge_alpha_1se': 316.22776601683796, 'lasso_alpha_min': 0.31622776601683794, 'lasso_alpha_1se': 1000.0, 'best_tree_depth': 10, 'rf_best': {'min_samples_leaf': 1, 'max_features': 0.5}, 'lasso_zero_coefs': [], 'lasso_1se_zero_coefs': ['total_rooms', 'ocean_proximity_ISLAND', 'ocean_proximity_NEAR BAY'], 'best_validation_model': 'Random forest', 'residuals_at_cap': {'n_val_at_cap': 207, 'mean_residual_at_cap': 68754.21371980675, 'mean_residual_below_cap': -3864.121991838818}}

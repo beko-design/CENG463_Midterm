@@ -1,8 +1,8 @@
 {
-  "python": "3.13.18",
-  "platform": "Linux-6.18.44-fc-v1252-x86_64-with-glibc2.39",
-  "processor": "x86_64",
-  "cpu_count": 2,
+  "python": "3.13.5",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "cpu_count": 12,
   "numpy": "2.5.3",
   "pandas": "3.0.5",
   "scikit-learn": "1.9.1",

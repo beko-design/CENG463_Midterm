@@ -1,8 +1,8 @@
 experiment,procedure,cv_roc_auc_mean,cv_roc_auc_std,cv_macro_f1_mean
 "D1 noise-only features (2000 noise, k=20, n=2000)",VALID: SelectKBest inside each CV fold,0.4882479657428174,0.00622697865073908,0.45718014926140044
 "D1 noise-only features (2000 noise, k=20, n=2000)",INVALID: SelectKBest fitted on all rows before CV,0.6605960074481944,0.023656478062694216,0.5131883735254441
-D2 target-mean encoding of high-cardinality key,VALID: no encoded key (reference pipeline),0.9043068067553606,0.005507118502820917,0.7805959388241746
-D2 target-mean encoding of high-cardinality key,VALID: encoding fitted on training fold only,0.8986192233932933,0.005566806568919004,0.7672146437101591
-D2 target-mean encoding of high-cardinality key,INVALID: encoding fitted on all rows (uses own label),0.9448670266288319,0.004078341476444108,0.8358104172609808
+D2 target-mean encoding of high-cardinality key,VALID: no encoded key (reference pipeline),0.9043067887312581,0.0055071299771031305,0.7805959388241746
+D2 target-mean encoding of high-cardinality key,VALID: encoding fitted on training fold only,0.8986192233932933,0.005566806568918923,0.7672146437101591
+D2 target-mean encoding of high-cardinality key,INVALID: encoding fitted on all rows (uses own label),0.9448670356408831,0.0040783289063821004,0.8358104172609808
 D2 target-mean encoding of high-cardinality key,"INVALID procedure, scored on untouched validation split",0.8788009165180894,,0.7483309602910933
 D2 target-mean encoding of high-cardinality key,"VALID procedure, scored on untouched validation split",0.9014609530440785,,0.7726832832856761

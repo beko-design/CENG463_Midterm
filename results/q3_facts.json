@@ -21,7 +21,7 @@
     "test": 4128
   },
   "ridge_alpha_min": 0.1,
-  "ridge_alpha_1se": 316.2277660168379,
+  "ridge_alpha_1se": 316.22776601683796,
   "lasso_alpha_min": 0.31622776601683794,
   "lasso_alpha_1se": 1000.0,
   "best_tree_depth": 10,

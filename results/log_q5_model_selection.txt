@@ -1,59 +1,3 @@
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 1 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 2 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 3 are removed. Consider decreasing the number of bins.
-  warnings.warn(
-C:\Users\msipc\OneDrive\Masaüstü\CENG463_Midterm_LLM\.venv\Lib\site-packages\sklearn\preprocessing\_discretization.py:385: UserWarning: Bins whose width are too small (i.e., <= 1e-8) in feature 4 are removed. Consider decreasing the number of bins.
-  warnings.warn(
 LogReg 0.7805959388241746
 NaiveBayes 0.7711557554774042
 kNN 0.7774166800530983
@@ -73,38 +17,37 @@ GradientBoosting 0.8135545364882315
 0  GradientBoosting  RandomForest       0.014376        0.014386  0.011494   0.017463              0.0  5000  39032  example (OOF predictions, train+validation)
 1  GradientBoosting        LogReg       0.032970        0.032995  0.029351   0.036634              0.0  5000  39032  example (OOF predictions, train+validation)
                   cv_macro_f1  robustness_mean_f1  interpretability_1to5  train_plus_inference_s  simplicity_1to5  weighted_score
-GradientBoosting     0.813555            0.748198                      2               24.780447                2        0.559745
-LogReg               0.780596            0.747740                      5                1.767391                5        0.545647
-DecisionTree         0.789726            0.744372                      4                0.318905                4        0.516605
-AdaBoost             0.797009            0.752223                      3              108.618717                2        0.491059
-RandomForest         0.799208            0.748288                      2                2.269331                3        0.481197
-NaiveBayes           0.771156            0.745432                      4                0.234485                4        0.341461
-kNN                  0.777417            0.742838                      2                2.756024                4        0.192973
-LogReg              0.9526
-DecisionTree        0.0316
-GradientBoosting    0.0086
-AdaBoost            0.0054
-RandomForest        0.0014
-NaiveBayes          0.0004
+GradientBoosting     0.813555            0.748198                      2                9.176543                2        0.560108
+LogReg               0.780596            0.747740                      5                0.475776                5        0.551812
+DecisionTree         0.789726            0.744372                      4                0.139648                4        0.515095
+AdaBoost             0.797009            0.752223                      3               40.368314                2        0.491059
+RandomForest         0.799208            0.748288                      2                0.487180                3        0.491043
+NaiveBayes           0.771156            0.745432                      4                0.094059                4        0.341461
+kNN                  0.777417            0.742838                      2                0.605211                4        0.202406
+LogReg              0.9742
+DecisionTree        0.0108
+GradientBoosting    0.0076
+AdaBoost            0.0044
+RandomForest        0.0030
        perturbed_criterion  factor            winner         runner_up    margin
-0              cv_macro_f1     0.0            LogReg        NaiveBayes  0.189077
-1              cv_macro_f1     0.5            LogReg      DecisionTree  0.099991
-2              cv_macro_f1     2.0  GradientBoosting      RandomForest  0.159184
-3              cv_macro_f1     3.0  GradientBoosting      RandomForest  0.201623
-4       robustness_mean_f1     0.0      DecisionTree  GradientBoosting  0.021187
-5       robustness_mean_f1     0.5  GradientBoosting            LogReg  0.011290
-6       robustness_mean_f1     2.0  GradientBoosting          AdaBoost  0.003788
-7       robustness_mean_f1     3.0          AdaBoost  GradientBoosting  0.046134
-8    interpretability_1to5     0.0  GradientBoosting      RandomForest  0.098186
-9    interpretability_1to5     0.5  GradientBoosting      RandomForest  0.087276
-10   interpretability_1to5     2.0            LogReg      DecisionTree  0.079758
-11   interpretability_1to5     3.0            LogReg      DecisionTree  0.115983
+0              cv_macro_f1     0.0            LogReg        NaiveBayes  0.200286
+1              cv_macro_f1     0.5            LogReg      DecisionTree  0.109894
+2              cv_macro_f1     2.0  GradientBoosting      RandomForest  0.152643
+3              cv_macro_f1     3.0  GradientBoosting      RandomForest  0.196631
+4       robustness_mean_f1     0.0      DecisionTree  GradientBoosting  0.018984
+5       robustness_mean_f1     0.5  GradientBoosting            LogReg  0.005017
+6       robustness_mean_f1     2.0  GradientBoosting          AdaBoost  0.004103
+7       robustness_mean_f1     3.0          AdaBoost  GradientBoosting  0.045855
+8    interpretability_1to5     0.0  GradientBoosting      RandomForest  0.086331
+9    interpretability_1to5     0.5  GradientBoosting      RandomForest  0.076738
+10   interpretability_1to5     2.0            LogReg      DecisionTree  0.086153
+11   interpretability_1to5     3.0            LogReg      DecisionTree  0.121465
 12  train_plus_inference_s     0.0  GradientBoosting          AdaBoost  0.049567
-13  train_plus_inference_s     0.5  GradientBoosting            LogReg  0.037482
-14  train_plus_inference_s     2.0            LogReg      DecisionTree  0.001041
-15  train_plus_inference_s     3.0      DecisionTree            LogReg  0.022293
-16         simplicity_1to5     0.0  GradientBoosting          AdaBoost  0.076318
-17         simplicity_1to5     0.5  GradientBoosting            LogReg  0.067472
-18         simplicity_1to5     2.0            LogReg      DecisionTree  0.056705
-19         simplicity_1to5     3.0            LogReg      DecisionTree  0.079758
+13  train_plus_inference_s     0.5  GradientBoosting            LogReg  0.034428
+14  train_plus_inference_s     2.0            LogReg      DecisionTree  0.014996
+15  train_plus_inference_s     3.0      DecisionTree            LogReg  0.003105
+16         simplicity_1to5     0.0  GradientBoosting          AdaBoost  0.076721
+17         simplicity_1to5     0.5  GradientBoosting            LogReg  0.061364
+18         simplicity_1to5     2.0            LogReg      DecisionTree  0.063683
+19         simplicity_1to5     3.0            LogReg      DecisionTree  0.086153
 Selection rule frozen -> results/q5_frozen_rule.json. Run q5e_final_test.py ONCE for the test evaluation.
